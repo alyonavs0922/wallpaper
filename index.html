@@ -34,6 +34,6 @@
 <footer><div class="foot"><p>© 2026 WALLPAPER LAB · Charlotte, North Carolina</p><div class="foot-links"><a href="tel:+19543103113">(954) 310-3113</a><a href="https://www.instagram.com/wallpaperlab.nc/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61582763230359" target="_blank" rel="noopener">Facebook</a></div></div></footer>
 <script>
 const b=document.querySelector('.menu'),m=document.querySelector('.mobile');function setMenu(o){m.classList.toggle('open',o);document.body.classList.toggle('lock',o);b.textContent=o?'×':'☰';b.setAttribute('aria-expanded',String(o));m.setAttribute('aria-hidden',String(!o))}b.onclick=()=>setMenu(!m.classList.contains('open'));m.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
-document.querySelector('#quote').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.querySelector(id).value.trim();const text=['Hi WALLPAPER LAB! I would like a wallpaper installation estimate.','',`Name: ${v('#name')}`,`Phone: ${v('#phone')}`,`City: ${v('#city')||'Not provided'}`,`Wallpaper: ${v('#paper')||'Not provided'}`,`Project details: ${v('#details')||'Not provided'}`].join('\n');if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){location.href='sms:+19543103113?&body='+encodeURIComponent(text)}else{alert('Please call (954) 310-3113 or message @wallpaperlab.nc on Instagram.')}});
+});
 </script>
 </body></html>
